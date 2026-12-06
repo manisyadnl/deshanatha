@@ -1,4 +1,4 @@
-project:
+﻿project:
   type: book
   output-dir: docs
   resources:
@@ -13,7 +13,7 @@ book:
   date: today
   description: "Deskripsi singkat tentang buku"
   cover-image: images/manisya.jpeg
-  po-url: https://github.com/pakardata1/ebook-template-quarto.git
+  repo-url: https://github.com/manisyadnl/deshanatha
   repo-actions: [edit, issue]
   sidebar:
     tools:
@@ -70,3 +70,4 @@ execute:
   message: false
 
 lang: id
+
