@@ -8,7 +8,7 @@
     - assets/epub-reader.js
 
 book:
-  title: "E-book Quarto"
+  title: "Pengantar Statitiska"
   author: "Manisya Desha Natha Laily"
   date: today
   description: "Deskripsi singkat tentang buku"

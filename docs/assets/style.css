@@ -199,3 +199,400 @@ body {
 *::-moz-selection {
   background: none;
 }
+
+
+
+
+/* ==========================================================
+   TEMA PINK (aksen ungu & biru tipis)
+   File tambahan: hanya mengubah WARNA, tidak mengubah ukuran,
+   posisi, atau struktur dari assets/style.css.
+   Letakkan SETELAH style.css supaya menimpa warna lama.
+   ========================================================== */
+
+:root {
+  --pink:        #f4a6c6;  /* aksen: garis, border */
+  --pink-sedang: #fbd3e3;
+  --pink-muda:   #fff0f6;
+  --pink-tua:    #c2578a;  /* tautan, menu aktif */
+  --pink-gelap:  #9d3d6b;  /* judul */
+  --ungu-muda:   #f6efff;  /* aksen tipis */
+  --ungu:        #cdb4f0;
+  --biru-muda:   #eef5ff;  /* aksen tipis */
+  --biru:        #9cc4f0;
+  --gradasi:     linear-gradient(90deg, #f4a6c6, #f7b2cd, #cdb4f0, #9cc4f0);
+}
+
+/* ---------- Tautan & judul ---------- */
+a {
+  color: var(--pink-tua);
+}
+a:hover {
+  color: var(--pink-gelap);
+}
+
+h1, h2, h3, h4,
+.title {
+  color: var(--pink-gelap);
+}
+
+h2 {
+  border-bottom: 2px solid transparent;
+  border-image: var(--gradasi) 1;
+}
+
+p.caption,
+figcaption {
+  color: var(--pink-tua);
+}
+
+/* ---------- Sidebar kiri ---------- */
+#quarto-sidebar {
+  background: linear-gradient(180deg, #ffe3ef 0%, var(--pink-muda) 45%, var(--ungu-muda) 80%, var(--biru-muda) 100%);
+}
+
+#quarto-sidebar .sidebar-title a,
+#quarto-sidebar .sidebar-title {
+  color: var(--pink-gelap);
+}
+
+#quarto-sidebar .sidebar-item a,
+#quarto-sidebar .sidebar-item .menu-text {
+  color: #a8466f;
+}
+
+#quarto-sidebar .sidebar-item a:hover {
+  color: var(--pink-gelap);
+}
+
+#quarto-sidebar .sidebar-item a.active,
+#quarto-sidebar .sidebar-item a.active .menu-text {
+  color: var(--pink-tua);
+  font-weight: 600;
+}
+
+/* Foto penulis di sidebar: hanya warna cincin dan bayangan */
+#quarto-sidebar .sidebar-header::before {
+  outline-color: #e07aa5;
+  box-shadow: 0 0 0 7px rgba(244, 166, 198, 0.40),
+              0 10px 24px rgba(194, 87, 138, 0.25);
+}
+
+/* ---------- Daftar isi kanan ---------- */
+#TOC a,
+nav[role="doc-toc"] a {
+  color: #a8466f;
+}
+#TOC a.active,
+nav[role="doc-toc"] a.active,
+nav[role="doc-toc"] ul > li > a.active {
+  color: var(--pink-tua);
+  border-left-color: var(--pink);
+}
+
+/* ---------- Foto di halaman penulis ---------- */
+#penulis .author-portrait {
+  outline-color: #e07aa5;
+  box-shadow: 0 0 0 7px rgba(244, 166, 198, 0.40),
+              0 10px 24px rgba(194, 87, 138, 0.25);
+}
+
+/* ---------- Tabel (teks putih tetap dipertahankan) ---------- */
+table {
+  background-color: #b5487d !important;
+  border-color: var(--pink) !important;
+}
+table thead th,
+table > thead > tr > th {
+  background-color: var(--pink-gelap) !important;
+  border-bottom: 2px solid var(--pink) !important;
+}
+table tbody tr:nth-child(even) td {
+  background-color: rgba(255, 255, 255, 0.10) !important;
+}
+caption {
+  color: var(--pink-gelap);
+}
+
+/* ---------- Blok kode ---------- */
+div.sourceCode,
+pre.sourceCode {
+  background-color: var(--pink-muda);
+  border-left: 4px solid var(--pink);
+}
+p code,
+li code,
+td code {
+  color: var(--pink-tua);
+}
+
+/* ---------- Tombol salin / unduh ---------- */
+.copy,
+.download,
+.code-copy-button {
+  background-color: var(--pink-sedang);
+  color: var(--pink-gelap);
+}
+.copy:hover,
+.download:hover,
+.code-copy-button:hover {
+  background-color: var(--pink);
+  color: #fff;
+}
+
+/* ---------- Navigasi halaman (Sebelumnya / Berikutnya) ---------- */
+.nav-page a,
+.page-navigation a {
+  color: var(--pink-tua);
+}
+.nav-page a:hover,
+.page-navigation a:hover {
+  color: var(--pink-gelap);
+}
+
+/* ---------- Kutipan ---------- */
+blockquote {
+  border-left: 4px solid var(--pink);
+  background: var(--pink-muda);
+}
+
+
+
+
+/* ==========================================================
+   TEMA PINK (aksen ungu & biru tipis)
+   File tambahan: hanya mengubah WARNA, tidak mengubah ukuran,
+   posisi, atau struktur dari assets/style.css.
+   Letakkan SETELAH style.css supaya menimpa warna lama.
+   ========================================================== */
+
+:root {
+  --pink:        #f4a6c6;  /* aksen: garis, border */
+  --pink-sedang: #fbd3e3;
+  --pink-muda:   #fff0f6;
+  --pink-tua:    #c2578a;  /* tautan, menu aktif */
+  --pink-gelap:  #9d3d6b;  /* judul */
+  --ungu-muda:   #f6efff;  /* aksen tipis */
+  --ungu:        #cdb4f0;
+  --biru-muda:   #eef5ff;  /* aksen tipis */
+  --biru:        #9cc4f0;
+  --gradasi:     linear-gradient(90deg, #f4a6c6, #f7b2cd, #cdb4f0, #9cc4f0);
+}
+
+/* ---------- Tautan & judul ---------- */
+a {
+  color: var(--pink-tua);
+}
+a:hover {
+  color: var(--pink-gelap);
+}
+
+h1, h2, h3, h4,
+.title {
+  color: var(--pink-gelap);
+}
+
+h2 {
+  border-bottom: 2px solid transparent;
+  border-image: var(--gradasi) 1;
+}
+
+p.caption,
+figcaption {
+  color: var(--pink-tua);
+}
+
+/* ---------- Sidebar kiri ---------- */
+#quarto-sidebar {
+  background: linear-gradient(180deg, #ffe3ef 0%, var(--pink-muda) 45%, var(--ungu-muda) 80%, var(--biru-muda) 100%);
+}
+
+#quarto-sidebar .sidebar-title a,
+#quarto-sidebar .sidebar-title {
+  color: var(--pink-gelap);
+}
+
+#quarto-sidebar .sidebar-item a,
+#quarto-sidebar .sidebar-item .menu-text {
+  color: #a8466f;
+}
+
+#quarto-sidebar .sidebar-item a:hover {
+  color: var(--pink-gelap);
+}
+
+#quarto-sidebar .sidebar-item a.active,
+#quarto-sidebar .sidebar-item a.active .menu-text {
+  color: var(--pink-tua);
+  font-weight: 600;
+}
+
+/* Foto penulis di sidebar: hanya warna cincin dan bayangan */
+#quarto-sidebar .sidebar-header::before {
+  outline-color: #e07aa5;
+  box-shadow: 0 0 0 7px rgba(244, 166, 198, 0.40),
+              0 10px 24px rgba(194, 87, 138, 0.25);
+}
+
+/* ---------- Daftar isi kanan ---------- */
+#TOC a,
+nav[role="doc-toc"] a {
+  color: #a8466f;
+}
+#TOC a.active,
+nav[role="doc-toc"] a.active,
+nav[role="doc-toc"] ul > li > a.active {
+  color: var(--pink-tua);
+  border-left-color: var(--pink);
+}
+
+/* ---------- Foto di halaman penulis ---------- */
+#penulis .author-portrait {
+  outline-color: #e07aa5;
+  box-shadow: 0 0 0 7px rgba(244, 166, 198, 0.40),
+              0 10px 24px rgba(194, 87, 138, 0.25);
+}
+
+/* ---------- Tabel (teks putih tetap dipertahankan) ---------- */
+table {
+  background-color: #b5487d !important;
+  border-color: var(--pink) !important;
+}
+table thead th,
+table > thead > tr > th {
+  background-color: var(--pink-gelap) !important;
+  border-bottom: 2px solid var(--pink) !important;
+}
+table tbody tr:nth-child(even) td {
+  background-color: rgba(255, 255, 255, 0.10) !important;
+}
+caption {
+  color: var(--pink-gelap);
+}
+
+/* ---------- Blok kode ---------- */
+div.sourceCode,
+pre.sourceCode {
+  background-color: #ffe3ef;
+  border-left: 4px solid var(--pink);
+}
+p code,
+li code,
+td code {
+  color: var(--pink-tua);
+}
+
+/* ---------- Tombol salin / unduh ---------- */
+.copy,
+.download,
+.code-copy-button {
+  background-color: var(--pink-sedang);
+  color: var(--pink-gelap);
+}
+.copy:hover,
+.download:hover,
+.code-copy-button:hover {
+  background-color: var(--pink);
+  color: #fff;
+}
+
+/* ---------- Navigasi halaman (Sebelumnya / Berikutnya) ---------- */
+.nav-page a,
+.page-navigation a {
+  color: var(--pink-tua);
+}
+.nav-page a:hover,
+.page-navigation a:hover {
+  color: var(--pink-gelap);
+}
+
+/* ---------- Kutipan ---------- */
+blockquote {
+  border-left: 4px solid var(--pink);
+  background: var(--pink-muda);
+}
+
+
+/* ---------- Latar halaman (area yang tadinya putih) ---------- */
+html,
+body {
+  background: linear-gradient(180deg, #fff0f6 0%, #ffe8f2 100%) fixed;
+  color: #4a2a3a;
+}
+
+#quarto-content,
+#quarto-document-content,
+#quarto-margin-sidebar,
+#quarto-header,
+.page-columns,
+.nav-footer,
+.page-navigation {
+  background-color: transparent;
+}
+
+/* kolom isi dibuat sedikit lebih terang agar teks tetap nyaman dibaca */
+#quarto-document-content {
+  background-color: rgba(255, 255, 255, 0.35);
+  border-radius: 12px;
+}
+
+blockquote {
+  background: #ffe3ef;
+}
+
+
+/* ==========================================================
+   PEMBEDA AREA (versi tegas)
+   Tiga zona kini jelas berbeda:
+   1) latar halaman  = pink sangat muda
+   2) sidebar kiri   = pink lebih pekat + gradasi
+   3) kolom isi      = kartu putih-pink dengan bingkai dan bayangan
+   ========================================================== */
+
+/* 1) Latar halaman */
+html,
+body {
+  background: linear-gradient(180deg, #ffeef5 0%, #ffe0ec 100%) fixed;
+}
+
+/* 2) Sidebar kiri lebih pekat */
+#quarto-sidebar {
+  background: linear-gradient(180deg, #f8bcd6 0%, #fbd0e2 40%, #ecd9fa 75%, #d6e8fd 100%);
+  box-shadow: 4px 0 18px rgba(194, 87, 138, 0.18);
+}
+
+#quarto-sidebar .sidebar-item a.active {
+  background: rgba(255, 255, 255, 0.60);
+  border-radius: 8px;
+}
+
+#quarto-sidebar .sidebar-item a:hover {
+  background: rgba(255, 255, 255, 0.40);
+  border-radius: 8px;
+}
+
+/* 3) Kolom isi sebagai kartu */
+#quarto-document-content {
+  background-color: #fffafc;
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px #f4a6c6, 0 10px 28px rgba(194, 87, 138, 0.18);
+  padding: 0.5rem 1.25rem;
+  box-sizing: border-box;
+}
+
+/* Daftar isi kanan: perbaiki tautan aktif yang masih biru */
+#quarto-margin-sidebar nav[role="doc-toc"] a.active,
+#quarto-margin-sidebar #TOC .active,
+#quarto-margin-sidebar #TOC a.active {
+  color: var(--pink-tua) !important;
+  font-weight: 600;
+  border-left-color: var(--pink-tua) !important;
+}
+#quarto-margin-sidebar nav[role="doc-toc"] a {
+  color: #a8466f;
+}
+#quarto-margin-sidebar .toc-title,
+#quarto-margin-sidebar #toc-title {
+  color: var(--pink-gelap);
+  font-weight: 600;
+}
