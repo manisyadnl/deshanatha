@@ -8,7 +8,7 @@
 
 <meta name="description" content="Deskripsi singkat tentang buku">
 
-<title>3&nbsp; Bab3 – Pengantar Statitiska</title>
+<title>3&nbsp; Memilih Uji yang Tepat – Pengantar Statitiska</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -227,27 +227,24 @@ window.Quarto = {
     <h2 id="toc-title">Daftar Isi</h2>
    
   <ul>
-  <li><a href="#memilih-uji-yang-tepat" id="toc-memilih-uji-yang-tepat" class="nav-link active" data-scroll-target="#memilih-uji-yang-tepat"><span class="header-section-number">3.1</span> Memilih Uji yang Tepat</a>
+  <li><a href="#tiga-pertanyaan-kunci" id="toc-tiga-pertanyaan-kunci" class="nav-link active" data-scroll-target="#tiga-pertanyaan-kunci"><span class="header-section-number">3.0.1</span> Tiga Pertanyaan Kunci</a></li>
+  <li><a href="#tabel-ringkas" id="toc-tabel-ringkas" class="nav-link" data-scroll-target="#tabel-ringkas"><span class="header-section-number">3.0.2</span> Tabel Ringkas</a></li>
+  <li><a href="#uji-z" id="toc-uji-z" class="nav-link" data-scroll-target="#uji-z"><span class="header-section-number">3.1</span> Uji z</a>
   <ul class="collapse">
-  <li><a href="#tiga-pertanyaan-kunci" id="toc-tiga-pertanyaan-kunci" class="nav-link" data-scroll-target="#tiga-pertanyaan-kunci"><span class="header-section-number">3.1.1</span> Tiga Pertanyaan Kunci</a></li>
-  <li><a href="#tabel-ringkas" id="toc-tabel-ringkas" class="nav-link" data-scroll-target="#tabel-ringkas"><span class="header-section-number">3.1.2</span> Tabel Ringkas</a></li>
+  <li><a href="#uji-z-satu-sampel-ringkasan" id="toc-uji-z-satu-sampel-ringkasan" class="nav-link" data-scroll-target="#uji-z-satu-sampel-ringkasan"><span class="header-section-number">3.1.1</span> Uji z Satu Sampel (Ringkasan)</a></li>
+  <li><a href="#uji-z-dua-sampel" id="toc-uji-z-dua-sampel" class="nav-link" data-scroll-target="#uji-z-dua-sampel"><span class="header-section-number">3.1.2</span> Uji z Dua Sampel</a></li>
   </ul></li>
-  <li><a href="#uji-z" id="toc-uji-z" class="nav-link" data-scroll-target="#uji-z"><span class="header-section-number">3.2</span> Uji z</a>
+  <li><a href="#distribusi-t-dan-asumsinya" id="toc-distribusi-t-dan-asumsinya" class="nav-link" data-scroll-target="#distribusi-t-dan-asumsinya"><span class="header-section-number">3.2</span> Distribusi t dan Asumsinya</a>
   <ul class="collapse">
-  <li><a href="#uji-z-satu-sampel-ringkasan" id="toc-uji-z-satu-sampel-ringkasan" class="nav-link" data-scroll-target="#uji-z-satu-sampel-ringkasan"><span class="header-section-number">3.2.1</span> Uji z Satu Sampel (Ringkasan)</a></li>
-  <li><a href="#uji-z-dua-sampel" id="toc-uji-z-dua-sampel" class="nav-link" data-scroll-target="#uji-z-dua-sampel"><span class="header-section-number">3.2.2</span> Uji z Dua Sampel</a></li>
+  <li><a href="#asumsi-uji-t" id="toc-asumsi-uji-t" class="nav-link" data-scroll-target="#asumsi-uji-t"><span class="header-section-number">3.2.1</span> Asumsi Uji t</a></li>
+  <li><a href="#qq-plot-memeriksa-normalitas-secara-visual" id="toc-qq-plot-memeriksa-normalitas-secara-visual" class="nav-link" data-scroll-target="#qq-plot-memeriksa-normalitas-secara-visual"><span class="header-section-number">3.2.2</span> QQ-Plot: Memeriksa Normalitas Secara Visual</a></li>
   </ul></li>
-  <li><a href="#distribusi-t-dan-asumsinya" id="toc-distribusi-t-dan-asumsinya" class="nav-link" data-scroll-target="#distribusi-t-dan-asumsinya"><span class="header-section-number">3.3</span> Distribusi t dan Asumsinya</a>
+  <li><a href="#uji-t-satu-sampel" id="toc-uji-t-satu-sampel" class="nav-link" data-scroll-target="#uji-t-satu-sampel"><span class="header-section-number">3.3</span> Uji t Satu Sampel</a>
   <ul class="collapse">
-  <li><a href="#asumsi-uji-t" id="toc-asumsi-uji-t" class="nav-link" data-scroll-target="#asumsi-uji-t"><span class="header-section-number">3.3.1</span> Asumsi Uji t</a></li>
-  <li><a href="#qq-plot-memeriksa-normalitas-secara-visual" id="toc-qq-plot-memeriksa-normalitas-secara-visual" class="nav-link" data-scroll-target="#qq-plot-memeriksa-normalitas-secara-visual"><span class="header-section-number">3.3.2</span> QQ-Plot: Memeriksa Normalitas Secara Visual</a></li>
-  </ul></li>
-  <li><a href="#uji-t-satu-sampel" id="toc-uji-t-satu-sampel" class="nav-link" data-scroll-target="#uji-t-satu-sampel"><span class="header-section-number">3.4</span> Uji t Satu Sampel</a>
-  <ul class="collapse">
-  <li><a href="#langkah-12-hipotesis-dan-asumsi" id="toc-langkah-12-hipotesis-dan-asumsi" class="nav-link" data-scroll-target="#langkah-12-hipotesis-dan-asumsi"><span class="header-section-number">3.4.1</span> Langkah 1–2: Hipotesis dan Asumsi</a></li>
-  <li><a href="#langkah-3-perhitungan-manual" id="toc-langkah-3-perhitungan-manual" class="nav-link" data-scroll-target="#langkah-3-perhitungan-manual"><span class="header-section-number">3.4.2</span> Langkah 3: Perhitungan Manual</a></li>
-  <li><a href="#langkah-4-dengan-t.test" id="toc-langkah-4-dengan-t.test" class="nav-link" data-scroll-target="#langkah-4-dengan-t.test"><span class="header-section-number">3.4.3</span> Langkah 4: Dengan t.test()</a></li>
-  <li><a href="#langkah-5-kesimpulan" id="toc-langkah-5-kesimpulan" class="nav-link" data-scroll-target="#langkah-5-kesimpulan"><span class="header-section-number">3.4.4</span> Langkah 5: Kesimpulan</a></li>
+  <li><a href="#langkah-12-hipotesis-dan-asumsi" id="toc-langkah-12-hipotesis-dan-asumsi" class="nav-link" data-scroll-target="#langkah-12-hipotesis-dan-asumsi"><span class="header-section-number">3.3.1</span> Langkah 1–2: Hipotesis dan Asumsi</a></li>
+  <li><a href="#langkah-3-perhitungan-manual" id="toc-langkah-3-perhitungan-manual" class="nav-link" data-scroll-target="#langkah-3-perhitungan-manual"><span class="header-section-number">3.3.2</span> Langkah 3: Perhitungan Manual</a></li>
+  <li><a href="#langkah-4-dengan-t.test" id="toc-langkah-4-dengan-t.test" class="nav-link" data-scroll-target="#langkah-4-dengan-t.test"><span class="header-section-number">3.3.3</span> Langkah 4: Dengan t.test()</a></li>
+  <li><a href="#langkah-5-kesimpulan" id="toc-langkah-5-kesimpulan" class="nav-link" data-scroll-target="#langkah-5-kesimpulan"><span class="header-section-number">3.3.4</span> Langkah 5: Kesimpulan</a></li>
   </ul></li>
   <li><a href="#uji-t-dua-sampel-independen" id="toc-uji-t-dua-sampel-independen" class="nav-link" data-scroll-target="#uji-t-dua-sampel-independen"><span class="header-section-number">4</span> Uji t Dua Sampel Independen</a>
   <ul class="collapse">
@@ -290,7 +287,7 @@ window.Quarto = {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Bab3</span></h1>
+<h1 class="title"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Memilih Uji yang Tepat</span></h1>
 </div>
 
 
@@ -307,10 +304,8 @@ window.Quarto = {
 </header>
 
 
-<section id="memilih-uji-yang-tepat" class="level2" data-number="3.1">
-<h2 data-number="3.1" class="anchored" data-anchor-id="memilih-uji-yang-tepat"><span class="header-section-number">3.1</span> Memilih Uji yang Tepat</h2>
-<section id="tiga-pertanyaan-kunci" class="level3" data-number="3.1.1">
-<h3 data-number="3.1.1" class="anchored" data-anchor-id="tiga-pertanyaan-kunci"><span class="header-section-number">3.1.1</span> Tiga Pertanyaan Kunci</h3>
+<section id="tiga-pertanyaan-kunci" class="level3" data-number="3.0.1">
+<h3 data-number="3.0.1" class="anchored" data-anchor-id="tiga-pertanyaan-kunci"><span class="header-section-number">3.0.1</span> Tiga Pertanyaan Kunci</h3>
 <p>Ajukan pertanyaan berikut secara berurutan.</p>
 <ol type="1">
 <li>Berapa kelompok yang dibandingkan?
@@ -330,8 +325,8 @@ window.Quarto = {
 </ul></li>
 </ol>
 </section>
-<section id="tabel-ringkas" class="level3" data-number="3.1.2">
-<h3 data-number="3.1.2" class="anchored" data-anchor-id="tabel-ringkas"><span class="header-section-number">3.1.2</span> Tabel Ringkas</h3>
+<section id="tabel-ringkas" class="level3" data-number="3.0.2">
+<h3 data-number="3.0.2" class="anchored" data-anchor-id="tabel-ringkas"><span class="header-section-number">3.0.2</span> Tabel Ringkas</h3>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -388,11 +383,10 @@ window.Quarto = {
 </table>
 <p>Dalam praktik, uji t adalah pilihan bawaan. Uji z dipakai bila σ benar-benar diketahui dari proses yang stabil (misalnya spesifikasi mesin) atau bila sampel sangat besar sehingga s ≈ σ dan distribusi t praktis sama dengan normal.</p>
 </section>
-</section>
-<section id="uji-z" class="level2" data-number="3.2">
-<h2 data-number="3.2" class="anchored" data-anchor-id="uji-z"><span class="header-section-number">3.2</span> Uji z</h2>
-<section id="uji-z-satu-sampel-ringkasan" class="level3" data-number="3.2.1">
-<h3 data-number="3.2.1" class="anchored" data-anchor-id="uji-z-satu-sampel-ringkasan"><span class="header-section-number">3.2.1</span> Uji z Satu Sampel (Ringkasan)</h3>
+<section id="uji-z" class="level2" data-number="3.1">
+<h2 data-number="3.1" class="anchored" data-anchor-id="uji-z"><span class="header-section-number">3.1</span> Uji z</h2>
+<section id="uji-z-satu-sampel-ringkasan" class="level3" data-number="3.1.1">
+<h3 data-number="3.1.1" class="anchored" data-anchor-id="uji-z-satu-sampel-ringkasan"><span class="header-section-number">3.1.1</span> Uji z Satu Sampel (Ringkasan)</h3>
 <p>z = ̄x − μ0 σ/√ n</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>uji_z1 <span class="ot">&lt;-</span> <span class="cf">function</span>(x, mu0, sigma, <span class="at">arah =</span> <span class="fu">c</span>(<span class="st">"dua"</span>, <span class="st">"kanan"</span>, <span class="st">"kiri"</span>)) {</span>
@@ -413,8 +407,8 @@ window.Quarto = {
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="do">## 245.9639 -4.0361 0.0001</span></span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section>
-<section id="uji-z-dua-sampel" class="level3" data-number="3.2.2">
-<h3 data-number="3.2.2" class="anchored" data-anchor-id="uji-z-dua-sampel"><span class="header-section-number">3.2.2</span> Uji z Dua Sampel</h3>
+<section id="uji-z-dua-sampel" class="level3" data-number="3.1.2">
+<h3 data-number="3.1.2" class="anchored" data-anchor-id="uji-z-dua-sampel"><span class="header-section-number">3.1.2</span> Uji z Dua Sampel</h3>
 <p>Membandingkan mean dua populasi independen bila σ1 dan σ2 diketahui (atau kedua sampel besar, sehingga s1</p>
 <p>, s2 dapat dipakai sebagai pengganti):</p>
 <p><span class="math display">\[
@@ -453,8 +447,8 @@ z = \frac{(\bar{x}_1 - \bar{x}_2) - (\mu_1 - \mu_2)_0}{\sqrt{\frac{\sigma_1^2}{n
 <p>̄x − ̄x2 mendekati normal karena kedua sampel besar.</p>
 </section>
 </section>
-<section id="distribusi-t-dan-asumsinya" class="level2" data-number="3.3">
-<h2 data-number="3.3" class="anchored" data-anchor-id="distribusi-t-dan-asumsinya"><span class="header-section-number">3.3</span> Distribusi t dan Asumsinya</h2>
+<section id="distribusi-t-dan-asumsinya" class="level2" data-number="3.2">
+<h2 data-number="3.2" class="anchored" data-anchor-id="distribusi-t-dan-asumsinya"><span class="header-section-number">3.2</span> Distribusi t dan Asumsinya</h2>
 <p>Ketika σ diganti dengan s, statistik ̄x − μ s/√ n</p>
 <p>tidak lagi berdistribusi normal baku, melainkan dis- tribusi t dengan derajat bebas df. Distribusi t berekor lebih tebal untuk mengakomodasi ketidak- pastian tambahan dari menaksir σ.</p>
 <div class="cell">
@@ -473,8 +467,8 @@ z = \frac{(\bar{x}_1 - \bar{x}_2) - (\mu_1 - \mu_2)_0}{\sqrt{\frac{\sigma_1^2}{n
 </div>
 </div>
 <p>Jika kita keliru memakai 1,96 untuk sampel kecil (misalnya df = 5), peluang kesalahan Tipe I sebenarnya bukan 5% melainkan sekitar 10.7%.</p>
-<section id="asumsi-uji-t" class="level3" data-number="3.3.1">
-<h3 data-number="3.3.1" class="anchored" data-anchor-id="asumsi-uji-t"><span class="header-section-number">3.3.1</span> Asumsi Uji t</h3>
+<section id="asumsi-uji-t" class="level3" data-number="3.2.1">
+<h3 data-number="3.2.1" class="anchored" data-anchor-id="asumsi-uji-t"><span class="header-section-number">3.2.1</span> Asumsi Uji t</h3>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -530,8 +524,8 @@ z = \frac{(\bar{x}_1 - \bar{x}_2) - (\mu_1 - \mu_2)_0}{\sqrt{\frac{\sigma_1^2}{n
 </tbody>
 </table>
 </section>
-<section id="qq-plot-memeriksa-normalitas-secara-visual" class="level3" data-number="3.3.2">
-<h3 data-number="3.3.2" class="anchored" data-anchor-id="qq-plot-memeriksa-normalitas-secara-visual"><span class="header-section-number">3.3.2</span> QQ-Plot: Memeriksa Normalitas Secara Visual</h3>
+<section id="qq-plot-memeriksa-normalitas-secara-visual" class="level3" data-number="3.2.2">
+<h3 data-number="3.2.2" class="anchored" data-anchor-id="qq-plot-memeriksa-normalitas-secara-visual"><span class="header-section-number">3.2.2</span> QQ-Plot: Memeriksa Normalitas Secara Visual</h3>
 <p>QQ-plot membandingkan kuantil data dengan kuantil distribusi normal. Jika data normal, titik- titik mengikuti garis lurus.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a><span class="fu">set.seed</span>(<span class="dv">113</span>)</span>
@@ -560,8 +554,8 @@ z = \frac{(\bar{x}_1 - \bar{x}_2) - (\mu_1 - \mu_2)_0}{\sqrt{\frac{\sigma_1^2}{n
 <p>Pola melengkung menandakan kemencengan; satu titik yang jauh dari garis menandakan outlier.</p>
 </section>
 </section>
-<section id="uji-t-satu-sampel" class="level2" data-number="3.4">
-<h2 data-number="3.4" class="anchored" data-anchor-id="uji-t-satu-sampel"><span class="header-section-number">3.4</span> Uji t Satu Sampel</h2>
+<section id="uji-t-satu-sampel" class="level2" data-number="3.3">
+<h2 data-number="3.3" class="anchored" data-anchor-id="uji-t-satu-sampel"><span class="header-section-number">3.3</span> Uji t Satu Sampel</h2>
 <p><span class="math display">\[
 t = \frac{\bar{x} - \mu_0}{s / \sqrt{n}} \quad df = n - 1
 \]</span> Contoh: Divisi customer support menargetkan rata-rata waktu penyelesaian tiket paling lama 24 jam. Manajer mengambil sampel acak 18 tiket bulan ini. Apakah target terlampaui (rata-rata lebih dari 24 jam)?</p>
@@ -574,8 +568,8 @@ t = \frac{\bar{x} - \mu_0}{s / \sqrt{n}} \quad df = n - 1
 18.000 25.722  3.094 </code></pre>
 </div>
 </div>
-<section id="langkah-12-hipotesis-dan-asumsi" class="level3" data-number="3.4.1">
-<h3 data-number="3.4.1" class="anchored" data-anchor-id="langkah-12-hipotesis-dan-asumsi"><span class="header-section-number">3.4.1</span> Langkah 1–2: Hipotesis dan Asumsi</h3>
+<section id="langkah-12-hipotesis-dan-asumsi" class="level3" data-number="3.3.1">
+<h3 data-number="3.3.1" class="anchored" data-anchor-id="langkah-12-hipotesis-dan-asumsi"><span class="header-section-number">3.3.1</span> Langkah 1–2: Hipotesis dan Asumsi</h3>
 <p>H0 ∶ μ ≤ 24 jam (target terpenuhi); H1</p>
 <p>∶ μ &gt; 24 jam (target terlampaui); α = 0,05.</p>
 <div class="cell">
@@ -597,8 +591,8 @@ t = \frac{\bar{x} - \mu_0}{s / \sqrt{n}} \quad df = n - 1
 </div>
 <p>Dengan n = 18, data tampak kira-kira simetris dan titik QQ-plot mengikuti garis tanpa outlier – asumsi normalitas cukup terpenuhi.</p>
 </section>
-<section id="langkah-3-perhitungan-manual" class="level3" data-number="3.4.2">
-<h3 data-number="3.4.2" class="anchored" data-anchor-id="langkah-3-perhitungan-manual"><span class="header-section-number">3.4.2</span> Langkah 3: Perhitungan Manual</h3>
+<section id="langkah-3-perhitungan-manual" class="level3" data-number="3.3.2">
+<h3 data-number="3.3.2" class="anchored" data-anchor-id="langkah-3-perhitungan-manual"><span class="header-section-number">3.3.2</span> Langkah 3: Perhitungan Manual</h3>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a>n_t <span class="ot">&lt;-</span> <span class="fu">length</span>(tiket)</span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>t_hit <span class="ot">&lt;-</span> (<span class="fu">mean</span>(tiket) <span class="sc">-</span> <span class="dv">24</span>) <span class="sc">/</span> (<span class="fu">sd</span>(tiket) <span class="sc">/</span> <span class="fu">sqrt</span>(n_t))</span>
@@ -611,8 +605,8 @@ t = \frac{\bar{x} - \mu_0}{s / \sqrt{n}} \quad df = n - 1
 </div>
 </div>
 </section>
-<section id="langkah-4-dengan-t.test" class="level3" data-number="3.4.3">
-<h3 data-number="3.4.3" class="anchored" data-anchor-id="langkah-4-dengan-t.test"><span class="header-section-number">3.4.3</span> Langkah 4: Dengan t.test()</h3>
+<section id="langkah-4-dengan-t.test" class="level3" data-number="3.3.3">
+<h3 data-number="3.3.3" class="anchored" data-anchor-id="langkah-4-dengan-t.test"><span class="header-section-number">3.3.3</span> Langkah 4: Dengan t.test()</h3>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="fu">t.test</span>(tiket, <span class="at">mu =</span> <span class="dv">24</span>, <span class="at">alternative =</span> <span class="st">"greater"</span>)</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
@@ -639,8 +633,8 @@ attr(,"conf.level")
 </div>
 </div>
 </section>
-<section id="langkah-5-kesimpulan" class="level3" data-number="3.4.4">
-<h3 data-number="3.4.4" class="anchored" data-anchor-id="langkah-5-kesimpulan"><span class="header-section-number">3.4.4</span> Langkah 5: Kesimpulan</h3>
+<section id="langkah-5-kesimpulan" class="level3" data-number="3.3.4">
+<h3 data-number="3.3.4" class="anchored" data-anchor-id="langkah-5-kesimpulan"><span class="header-section-number">3.3.4</span> Langkah 5: Kesimpulan</h3>
 <p>t(17) = 2.36, p = 0.0152. Pada taraf 5%, terdapat bukti yang cukup bahwa rata-rata waktu penyelesaian tiket melebihi target 24 jam. Taksiran rata-ratanya 25.7 jam (CI 95%: 24.2–27.3 jam), sehingga kelebihannya kemungkinan antara 0.2 dan 3.3 jam.</p>
 </section>
 </section>
